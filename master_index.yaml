@@ -1,0 +1,27 @@
+- schema: music_video
+  path: MV_Archive/Rainbows/ด้วยแรงรัก/เออ ก็ใช่/_detail
+  node_config: null
+  metadata:
+    genre: Pop
+    release_year: '2534'
+    title: เออ ก็ใช่
+    primary_audio: /music
+    mv_files:
+    - /mv1
+    - /mv2
+  lyrics: null
+- schema: study_material
+  path: Study_Archive/TU/2565/2/CS213/1
+  node_config: null
+  metadata:
+    course_type: CS
+    lecturer: tr
+    ta: g
+    grading: ff
+    score_items: ff
+    syllabus: /music
+    topic: '1'
+    study_date: '2565-09-02'
+    slide: /pdf
+    audio_record: /m
+    notes: fkfjd

@@ -1,0 +1,2 @@
+Private note draft for permission testing in SArchive.
+This file should only be visible by authorized roles in the next implementation phase.
